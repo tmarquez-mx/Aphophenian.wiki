@@ -1,1 +1,1 @@
-Organización para la imaginación que relaciona y teoriza
+**Apophenian 2.0** Organización para la imaginación que relaciona y teoriza
