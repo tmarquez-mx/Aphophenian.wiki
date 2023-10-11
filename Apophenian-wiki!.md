@@ -6,7 +6,7 @@ En este curso el estudiante aprenderá a:
 * Teorizar desde los datos
 
 
-**Modalidad** :  Presencial  |  **Horario** :    Viernes 3-6pm.  | **Cupo**:   15 personas
+**Modalidad** :  Presencial  |   **Horario** :     Viernes 3-6pm.  |  **Cupo**:   15 personas
 
 ***
 
@@ -58,6 +58,8 @@ Puede apreciarse que habrá un uso intensivo de tecnología digital por lo que s
 ## Perfil del/la participante
 
 Esta materia se recomienda para estudiantes de posgrado de sociales y humanidades, de los primeros semestres que estén por iniciar la documentación teórica y/o empírica de sus tesis. Preferentemente para aquellos con un componente cualitativo importante en su investigación.
+
+
 
 
 
