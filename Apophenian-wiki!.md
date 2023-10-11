@@ -1,3 +1,4 @@
+Propuesta de materia optativa. Posgrado en Ciencias Sociales. **2024P**
 ## Fines de aprendizaje
 
 En este curso el estudiante aprenderá a:
