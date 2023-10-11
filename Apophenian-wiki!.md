@@ -37,9 +37,7 @@ La materia busca que mediante la escritura de notas y de memos, el estudiante se
 Como colorario, el estudiante aprenderá además principios básicos del análisis de datos cualitativos como operaciones que producen información que puesta en relación con otras piezas de datos empíricos y postulados teóricos, constituyen la sustancia que recorre el Zettelkaste (archivo) para general observaciones de un orden abstracto mayor, o teorizaciones. 
 
 
-
-<img width="745" alt="Captura de pantalla 2023-10-10 a la(s) 9 28 37 p m" src="https://github.com/tmarquez-mx/Aphophenian/assets/69394840/4bac0913-a2f1-40fa-a14f-410ca5121891">
-
+<img width="813" alt="Captura de pantalla 2023-10-10 a la(s) 10 10 21 p m" src="https://github.com/tmarquez-mx/Aphophenian/assets/69394840/f4831c20-121b-40e3-b616-9b62cdb2bc4c">
 
 
 
