@@ -32,7 +32,7 @@ Cupo: 15 personas
 
 
 
-Estamos en una nueva era epistémica, donde producimos más información, la gestionamos. El trabajo con conocimiento es diferente a otros tipos de trabajo en el sentido que no puede serguirse haciendo de la misma manera que se hacía 20-30 años atrás. 
+Estamos en una , donde producimos más información, la gestionamos. El trabajo con conocimiento es diferente a otros tipos de trabajo en el sentido que no puede serguirse haciendo de la misma manera que se hacía 20-30 años atrás. 
 
 Hay un cambio en la forma como pensamos, aprendemos y creamos. Un académico, un investigador es un trabajo del conocimiento que debe estar constantemente aprendiendo y compartiendo, es un trabajo en red. Debemos pensar no solo en la sociedad, en nuestros objetos de estudio, sino que debemos pensar en cómo pensamos, cómo aprendemos. 
 
