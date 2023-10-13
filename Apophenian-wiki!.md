@@ -1,4 +1,4 @@
-Propuesta de materia optativa. Posgrado en Ciencias Sociales. **2024P**
+Posgrado en Ciencias Sociales. Propuesta para materia optativa. **2024P**
 ## Fines de aprendizaje
 
 En este curso el estudiante aprenderá a:
@@ -13,7 +13,8 @@ En este curso el estudiante aprenderá a:
 
 
 
-<img width="475" alt="Temario_Zettelphenian" src="https://github.com/tmarquez-mx/Aphophenian/assets/69394840/d76d7da9-ecb5-4ee2-8646-6667fd56cd95">
+<img width="661" alt="Captura de pantalla 2023-10-13 a la(s) 12 06 59 p m" src="https://github.com/tmarquez-mx/Aphophenian/assets/69394840/100a8718-9e5b-462b-9fcd-724bb779581b">
+
 
 
 
@@ -22,7 +23,7 @@ En este curso el estudiante aprenderá a:
 
 
 ## Contexto
-Esta es una nueva era epistémica donde se ha magnificado y acelerado el ciclo de producción, circulación y consumo de información. Los investigadores en formación, es decir, se enfrentan a incuestionables retos y decisiones en torno a su preparación académica. Uno de ellos es visualizar que el trabajo que desarrollarán como profesionales del conocimiento, no se hará de la misma manera en que lo hacen sus maestros y, menos aún, los maestros de sus maestros. Incluso la forma de aprender, de crear, de observar y de entender el pensamiento mismo viene cambiando de manera importante. El estudiante debe prepararse para pensar la sociedad, pero ahora también para pensar como piensa. 
+Esta es una nueva era epistémica[(1)](https://journals.eagora.org/revEDU/article/view/2920) donde se ha magnificado y acelerado el ciclo de producción, circulación y consumo de información. Los investigadores en formación, es decir, se enfrentan a incuestionables retos y decisiones en torno a su preparación académica. Uno de ellos es visualizar que el trabajo que desarrollarán como profesionales del conocimiento, no se hará de la misma manera en que lo hacen sus maestros y, menos aún, los maestros de sus maestros. Incluso la forma de aprender, de crear, de observar y de entender el pensamiento mismo viene cambiando de manera importante. El estudiante debe prepararse para pensar la sociedad, pero ahora también para pensar como piensa. 
 
 ## Propuesta
 A partir de este contexto brevemente expresado aquí, se propone **Apophenian** como un curso de carácter práctico donde el estudiante lo mismo desarrollará un zettelkasten analógico con tarjetas y plumas a lo largo del semestre, que usará aplicaciones digitales apoyadas en IA para analizar datos cualitativos. En el camino se espera que desarrolle habilidades cognitivas y de organización tales como: 
@@ -38,7 +39,8 @@ La materia busca que mediante la escritura de notas y de memos el estudiante se 
 Como colorario, el estudiante aprenderá además principios básicos del análisis de datos cualitativos como operaciones que producen información que puesta en relación con otras piezas de datos empíricos y postulados teóricos, constituyen la sustancia ideacional que recorre el Zettelkasten (archivo) para general observaciones de un orden abstracto mayor, o teorizaciones. 
 
 
-<img width="813" alt="Captura de pantalla 2023-10-10 a la(s) 10 10 21 p m" src="https://github.com/tmarquez-mx/Aphophenian/assets/69394840/f4831c20-121b-40e3-b616-9b62cdb2bc4c">
+
+<img width="844" alt="Captura de pantalla 2023-10-13 a la(s) 11 59 47 a m" src="https://github.com/tmarquez-mx/Aphophenian/assets/69394840/5f615f86-fa40-46d7-b70d-10ef639ee07b">
 
 
 
